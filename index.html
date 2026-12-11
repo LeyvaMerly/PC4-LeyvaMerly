@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Mi Tienda</a>
+            <!-- Buscador -->
+            <form class="d-flex">
+                <input class="form-control me-2 bg-white text-dark" type="search" placeholder="Buscar productos">
+                <button class="btn btn-light" type="button">Buscar</button>
+            </form>
+            <button class="btn btn-primary">Carrito 
+                <span class="badge bg-danger">0</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mt-5 pt-4"></div>
+    <!--CONTENEDOR PRINCIPAL -->
+
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <!-- FILTROS LATERALES -->
+            <aside class="col-12 col-md-3 col-lg-2 bg-light p-3">
+                <h5>Filtros de búsqueda</h5>
+                <hr>
+                <h6>Categorías</h6>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">Ropa</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">Tecnología</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">Hogar</label>
+                </div>
+                <hr>
+
+                <h6>Precio</h6>
+                <input type="range" class="form-range" min="0" max="500">
+                <p>S/ 0 - S/ 500</p>
+            </aside>
+
+            <main class="col-12 col-md-9 col-lg-10 p-3">
+
+                <h4 class="mb-4">Productos disponibles</h4>
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="imagen-skeleton">
+                                <img src="imagen/imagen.jpg" class="imagen-producto" alt="Camiseta">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta celeste</h5>
+                                <p class="text-muted text-decoration-line-through mb-1">S/ 50.00</p>
+                                <p class="fw-bold text-primary">S/ 40.00</p>
+                                <span class="badge bg-success">En stock</span>
+
+                                <br><br>
+
+                                <label for="mostrarToast" class="btn btn-primary w-100 btn-agregar">
+                                    Añadir al Carrito</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="imagen-skeleton">
+                                <img src="imagen/imagen.jpg" class="imagen-producto" alt="Camiseta">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta básica</h5>
+                                <p class="text-muted text-decoration-line-through mb-1">S/ 50.00</p>
+                                <p class="fw-bold text-primary">S/ 40.00</p>
+                                <span class="badge bg-success">En stock</span>
+
+                                <br><br>
+
+                                <label for="mostrarToast" class="btn btn-primary w-100 btn-agregar">
+                                    Añadir al Carrito</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="imagen-skeleton">
+                                <img src="imagen/teclado.jpg" class="imagen-producto" alt="Camiseta">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">teclado</h5>
+                                <p class="text-muted text-decoration-line-through mb-1">S/ 540.00</p>
+                                <p class="fw-bold text-primary">S/ 230.00</p>
+                                <span class="badge bg-success">En stock</span>
+
+                                <br><br>
+
+                                <label for="mostrarToast" class="btn btn-primary w-100 btn-agregar">
+                                    Añadir al Carrito</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="imagen-skeleton">
+                                <img src="imagen/teclado.jpg" class="imagen-producto" alt="Camiseta">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">teclado</h5>
+                                <p class="text-muted text-decoration-line-through mb-1">S/ 500.00</p>
+                                <p class="fw-bold text-primary">S/ 250.00</p>
+                                <span class="badge bg-success">En stock</span>
+
+                                <br><br>
+
+                                <label for="mostrarToast" class="btn btn-primary w-100 btn-agregar">
+                                    Añadir al Carrito</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+
+    <input type="checkbox" id="mostrarToast" class="toast-control">
+    <div class="toast-personalizado">
+        <strong>Notificación</strong>
+        <p class="mb-2">
+            ¡Producto añadido al carrito!
+        </p>
+        <label for="mostrarToast" class="cerrar-toast">
+            Cerrar 
+        </label>
+    </div>
+</body>
+</html>

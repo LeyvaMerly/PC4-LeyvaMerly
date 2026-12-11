@@ -1,0 +1,108 @@
+
+$primary: #9954e7;
+$font-family-base: Arial, sans-serif;
+
+@import "bootstrap/scss/bootstrap";
+/* PREGUNTA 3 */
+
+@mixin efecto-tarjeta($zoom, $sombra) {
+    transition: all 0.3s ease;
+    &:hover {
+        transform: scale($zoom);
+        box-shadow: $sombra;
+    }
+}
+
+.card {
+    @include efecto-tarjeta(
+        1.03,
+        0px 4px 10px black
+    );
+}
+
+
+.btn-agregar {
+    cursor: pointer;
+    transition: transform 0.10s ease;
+}
+.btn-agregar:active {
+    transform: scale(0.95);
+}
+
+
+
+.toast-control {
+    display: none;
+}
+.toast-personalizado {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #198754;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    z-index: 1000;
+    min-width: 250px;
+}
+
+
+.toast-control:checked ~ .toast-personalizado {
+    display: block;
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 10;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cerrar-toast {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.imagen-skeleton {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.imagen-producto {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.imagen-skeleton::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #e0a6e7;
+    animation: cargando 2s forwards;
+}
+
+@keyframes cargando {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 1;
+        background-color: #f8f9fa;
+    }
+    100% {
+        opacity: 0;
+    }
+}
